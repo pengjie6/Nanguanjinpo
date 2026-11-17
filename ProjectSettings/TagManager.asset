@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Wall
+  - MergeCircle
+  - Topwall
+  - Block
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - BG
+  - Wall
+  - Fruit
+  - 2ndCam
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BG4
+    uniqueID: 3040184793
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: LineRender
+    uniqueID: 3162868793
+    locked: 0
+  - name: DropRender
+    uniqueID: 557673327
+    locked: 0
