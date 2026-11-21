@@ -64,7 +64,8 @@ public class ShopItemTemplate : MonoBehaviour
         // Debug.Log("ONLICKBUYBUTTON");
         SoundManager.Instance.PlaySFX(SoundManager.SFX.UIClickSFX);
         int goldHave = DataAPIController.instance.GetGold();
-        int intCost = Convert.ToInt32(cost_lb.text);
+        // 直接用 SetupItem 传进来的数值，不再从 UI 文本反解析（广告卡片的价格文本是 -1 占位）
+        int intCost = this.intCost;
         param.onConfirmAction = () =>
         {
             
@@ -76,20 +77,26 @@ public class ShopItemTemplate : MonoBehaviour
             }
             else if (type == ItemType.HAMMER || type == ItemType.ROTATE || type == ItemType.CHANGE)
             {
-                DataAPIController.instance.MinusGold(intCost);
+                // 广告解锁时 intCost 是负数占位（<0 走看视频分支），不能拿去扣金币，否则会反向加钱
+                if (intCost > 0) DataAPIController.instance.MinusGold(intCost);
                 DataAPIController.instance.AddItemTotal(type.ToString(), totalItem);
                 IngameController.instance.GoldChanged();
             }
         };
-        if (intCost <0) {
+
+        // 弹窗上的数值必须和卡片上写的一致，否则会出现「卡片写 x250、弹窗写 +1000」的错位
+        param.amount_lb = total_lb.text;                     // 卡片上的 x250 / x16000
+        param.cost_lb = intCost > 0 ? intCost.ToString() : null;
+        // cost 决定弹窗显示「确认购买」还是「观看」，每次都写，避免复用 param 带上次的旧值
+        param.cost = intCost;
+
+        if (intCost < 0)
+        {
             param.plaintext = "观看视频领取奖励";
-            param.cost = intCost;
             DialogManager.Instance.ShowDialog(DialogIndex.BuyConfirmDialog, param);
         }
         else if (enable == true)
         {
-            param.amount_lb = total_lb.text;
-            param.cost_lb = cost_lb.text;
             param.plaintext = "确定购买这个礼包吗";
             DialogManager.Instance.ShowDialog(DialogIndex.BuyConfirmDialog  , param);
         }

@@ -5,15 +5,11 @@ using UnityEngine;
 using TTSDK;
 #endif
 
-// 广告平台枚举
+// 广告平台枚举：本工程只接抖音小游戏，其它平台（TopOn / 微信）接入已移除
 public enum AdPlatformType
 {
     [InspectorName("抖音小游戏")]
     TickTok,
-    [InspectorName("TopOn聚合")]
-    TopOn,
-    [InspectorName("微信小游戏")]
-    WebChat,
 }
 
 
@@ -93,6 +89,12 @@ public class AdManager : MonoBehaviour
 
     private void Start()
     {
+#if UNITY_WEBGL && !UNITY_EDITOR
+        // 必须在任何广告/JS 交互之前接管：容器上报 JS 异常的 onError 通道 TTSDK 没有注册，
+        // 不接管的话每条 JS 异常都会引发 "No Api Named[onError]" 的自激循环，
+        // 最终把 Unity 打成 "PlayerLoop internal function has been called recursively"。
+        ContainerOnErrorBridge.Install();
+#endif
         // 抖音小游戏 SDK 初始化（WebGL 真机环境；编辑器下 TTSDK 为 mock，不需要初始化）
         InitTTSdk();
 
@@ -111,16 +113,8 @@ public class AdManager : MonoBehaviour
             Debug.LogWarning("插屏广告位ID列表为空, 将使用默认广告位");
         }
 
-        switch (adPlatformType)
-        {
-            case AdPlatformType.TickTok:
-                platFormIns = new TikTokPlatform(this.AppId, this.GetRandVideoAdId(), this.GetRandScreenAdId());
-
-                break;
-            case AdPlatformType.TopOn:
-                Debug.LogWarning("TopOn广告平台尚未实现");
-                break;
-        }
+        // 只保留抖音平台
+        platFormIns = new TikTokPlatform(this.AppId, this.GetRandVideoAdId(), this.GetRandScreenAdId());
         
         // 添加广告平台初始化检查
         if (this.platFormIns == null)
@@ -133,6 +127,15 @@ public class AdManager : MonoBehaviour
         }
         
         this.lastAdClickTime = Time.time;
+    }
+
+    private void Update()
+    {
+        // 驱动广告平台的延迟工作（销毁 / 重建）。
+        // 抖音 SDK 的回调是从 JS 侧 SendMessage 打进来的，回调里再调 TT 接口会导致
+        // PlayerLoop 重入崩溃（"the PlayerLoop internal function has been called recursively"），
+        // 所以重建动作统一挪到下一帧的 Update 里做。
+        this.platFormIns?.Tick();
     }
 
     private void InitTTSdk()
@@ -207,7 +210,11 @@ public class AdManager : MonoBehaviour
     public void ShowRewardedVideoAd(Action onSuccess, Action<string> onFail)
     {
         if (!this.CheckTimeLimit())
+        {
+            // 原来这里直接 return，两个回调都不触发，UI 会一直停在“正在播放”的状态
+            onFail?.Invoke("操作过于频繁，请稍后再试");
             return;
+        }
         
         if (this.platFormIns == null)
         {
@@ -262,5 +269,4 @@ public class AdManager : MonoBehaviour
         }
         lastAdClickTime = Time.time;
         return true;
-    }
-}
+    }}

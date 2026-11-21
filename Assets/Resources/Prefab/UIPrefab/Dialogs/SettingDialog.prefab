@@ -343,10 +343,6 @@ MonoBehaviour:
     m_Options:
     - m_Text: 简体中文
       m_Image: {fileID: 21300000, guid: 2a72040f89162bd4e9cbdc31cfe7bff0, type: 3}
-    - m_Text: "Espan\xF5l"
-      m_Image: {fileID: 21300000, guid: 2a72040f89162bd4e9cbdc31cfe7bff0, type: 3}
-    - m_Text: "Ti\u1EBFng Vi\u1EC7t"
-      m_Image: {fileID: 21300000, guid: 2a72040f89162bd4e9cbdc31cfe7bff0, type: 3}
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []

@@ -20,9 +20,17 @@ public class SpriteLibControl : MonoBehaviour
     {
         foreach(var sprite in _sprite)
         {
-            //Debug.Log(sprite.name.ToString ());
-            //Debug.Log(sprite.name);
-            spriteDict.Add(sprite.name, sprite);
+            if (sprite == null) continue;
+            // 用索引器取代 Add：Resources 里存在同名贴图时 Add 会抛
+            // "An item with the same key has already been added"，这里保留先加载到的那张即可
+            if (!spriteDict.ContainsKey(sprite.name))
+            {
+                spriteDict[sprite.name] = sprite;
+            }
+            else
+            {
+                Debug.LogWarning($"[贴图] 重复的贴图名 {sprite.name}，已忽略后一张");
+            }
         }
     }
 

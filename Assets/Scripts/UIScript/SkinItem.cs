@@ -29,7 +29,12 @@ public class SkinItem : MonoBehaviour
     public void OnEnable()
     {
         onClickAction = confirmBtnType.onClickAction;
+        onClickAction.RemoveListener(ButtonEvent);
         onClickAction.AddListener(ButtonEvent);
+    }
+    public void OnDisable()
+    {
+        onClickAction?.RemoveListener(ButtonEvent);
     }
     public void InitSkin(int skinType, bool isOwned, bool isDisable,string skinname)
     {
@@ -42,6 +47,8 @@ public class SkinItem : MonoBehaviour
     }
     /// <summary>
     /// 皮肤名（配置表里的 spritename）转中文显示
+    /// 注意：spriteName 同时充当贴图名（SpriteLibControl 用 "名字+Gray" 取灰图），
+    /// 所以只在显示层翻译，不去改 ItemConfig.asset 里的原始值。
     /// </summary>
     private static string SkinNameToChinese(string name)
     {
@@ -53,6 +60,17 @@ public class SkinItem : MonoBehaviour
             case "hammer": return "锤子";
             case "rotate": return "旋转";
             case "change": return "交换";
+
+            // 水果皮肤主题（ItemConfig.asset 中 type=4 的 8 套）
+            case "Default": return "经典水果";
+            case "Slice": return "水果切片";
+            case "Donut": return "甜甜圈";
+            case "Cookie": return "曲奇饼干";
+            case "Candy": return "糖果";
+            case "Fastfood": return "快餐美食";
+            case "Japanfood": return "日式料理";
+            case "Chinesefood": return "中华料理";
+
             default: return name;
         }
     }
@@ -158,10 +176,14 @@ public class SkinItem : MonoBehaviour
             
             SetItemUnquiped();
         };
+
+        // 弹窗中间那行大字显示皮肤名（广告领取时没有数量可写，写 +1000 会和实际奖励完全对不上）
+        param.amount_lb = skinName_lb != null ? skinName_lb.text : null;
+        param.cost_lb = intCost > 0 ? intCost.ToString() : null;
+
         if ((confirmBtnType.Btntype.Equals(ButtonType.Buy)) && goldHave >= intCost)
         {
             param.plaintext = "确定购买这个礼包吗";
-            param.cost_lb = intCost.ToString();
             DialogManager.Instance.ShowDialog(DialogIndex.BuyConfirmDialog, param);
         }
         else if (confirmBtnType.Btntype.Equals(ButtonType.Ads))

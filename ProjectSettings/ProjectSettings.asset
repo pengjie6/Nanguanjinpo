@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: "\u751C\u56ED\u4F11\u95F2\u63A2\u79D8"
+  productName: "\u96BE\u5173\u5C3D\u7834\u5954\u8D74\u66D9\u5149"
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -832,7 +832,7 @@ PlayerSettings:
     QNX: 1
     Stadia: 1
     VisionOS: 1
-    WebGL: 1
+    WebGL: 0
     Windows Store Apps: 1
     XboxOne: 1
     iPhone: 1

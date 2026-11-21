@@ -12,7 +12,7 @@ public class LableChooseDialog : BaseDialog
 
     [Header("jiliBtn 激励视频奖励")]
     [Tooltip("看完激励视频发放的金币数量，需与 AdConfirm 预制体里 value 文本显示的数值一致")]
-    [SerializeField] private int jiliRewardGold = 100;
+    [SerializeField] private int jiliRewardGold = 1000;
 
     [HideInInspector]
     public UnityEvent<int> onGoldChanged = new UnityEvent<int>();

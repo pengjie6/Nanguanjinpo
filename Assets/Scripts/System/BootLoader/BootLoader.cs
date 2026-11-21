@@ -56,6 +56,8 @@ public class BootLoader : MonoBehaviour
     }
     private void SetupAfterInitConfig()
     {
+        // 先修存档里的重复皮肤 id，再建字典，避免历史存档让 InitFruitSkin 抛重复键异常
+        DataAPIController.instance.RepairFruitSkinOwned();
         SkinLibControl.Instance.InitFruitSkin();
         MainScreenViewParam param = new();
         param.totalGold = DataAPIController.instance.GetGold();

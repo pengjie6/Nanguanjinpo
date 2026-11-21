@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  IL2CPP 代码保留清单（UnityLinker）。
+
+  背景：本项目 WebGL / 抖音小游戏构建开启了脚本剥离（Managed Stripping Level = Low）。
+  SoundFactory 这类"纯数据 ScriptableObject"只有字段、没有方法，全项目仅通过
+  Resources.Load(...) as SoundFactory 这种运行时转换使用，UnityLinker 看不到引用，
+  会把整个类型裁掉，运行时表现为：
+
+    The referenced script (SoundFactory) on this Behaviour is missing!
+    A scripted object (probably SoundFactory?) has a different serialization layout
+    (Read 44 bytes but expected 348 bytes)
+    Trying to get length of sound which is not loaded.
+
+  按单个类型保留不够稳（嵌套类、泛型委托实例仍可能被裁，并会引出
+  "null function or function signature mismatch" 崩溃），这里直接保留整个用户程序集。
+  引擎与第三方程序集仍然正常剥离，对包体影响很小。
+-->
+<linker>
+  <assembly fullname="Assembly-CSharp" preserve="all" />
+</linker>

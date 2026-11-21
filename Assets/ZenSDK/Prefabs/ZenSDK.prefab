@@ -51,4 +51,3 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b8819076471a84ecb9b08b0bc2ac5219, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  zenPrefab: {fileID: 1247756067523118, guid: 871bdff1e7cb24b239481aa6f6d1f57d, type: 2}

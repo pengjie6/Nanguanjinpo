@@ -29,7 +29,8 @@ public class DialogManager : MonoBehaviour
             GameObject dialog = Instantiate(Resources.Load("Prefab/UIPrefab/Dialogs/" + dialogName, typeof(GameObject))) as GameObject;
             dialog.transform.SetParent(anchorDialog, false);
             dialog.GetComponent<BaseDialog>().Init();
-            dicDialog.Add(dialogIndex, dialog.GetComponent<BaseDialog>());
+            // 索引器而非 Add：Start 协程万一被重复触发，Add 会抛重复键异常导致后续弹窗全部拿不到
+            dicDialog[dialogIndex] = dialog.GetComponent<BaseDialog>();
             canvas.worldCamera = CameraMain.instance.main;
         }
     }

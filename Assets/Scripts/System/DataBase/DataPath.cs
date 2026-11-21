@@ -13,6 +13,8 @@ public class DataPath
     public const string GOLD = "inventory/gold";
     public const string DAILYDATA = "inventory/dailyData";
     public const string DAYCHECKED = "inventory/lastCheckedData"; 
+    /// <summary>每日礼物最近一次领取日期（yyyy-MM-dd）</summary>
+    public const string LASTDAILYCLAIM = "inventory/lastDailyClaimData";
     public const string CURRENTFRUITSKIN = "inventory/currentFruitSkinID";
     public const string CURRENTBOXSKIN = "inventory/currentBoxSkinID";
     public const string FRUITSKIN = "inventory/fruitskinOwned";

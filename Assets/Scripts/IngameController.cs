@@ -15,6 +15,22 @@ public class IngameController : MonoBehaviour
     public bool isPause = false;
     public bool isGameOver = false;
 
+    // 复活后的无敌时间：这段时间内顶墙不做死亡判定，
+    // 避免「刚复活、清场特效还没播完就被判死」。
+    private float reviveGraceUntil = -1f;
+    public bool InReviveGrace { get { return Time.time < reviveGraceUntil; } }
+
+    public void StartReviveGrace(float seconds)
+    {
+        reviveGraceUntil = Time.time + Mathf.Max(0f, seconds);
+        Debug.Log($"[复活] 无敌 {seconds} 秒（至 {reviveGraceUntil:F2}）");
+    }
+
+    public void EndReviveGrace()
+    {
+        reviveGraceUntil = -1f;
+    }
+
     public int FirstID { get { return firstID; } }
     public int Score { get { return score; } }
     public GameObject Wall { get { return wall; } }
@@ -192,17 +208,20 @@ public class IngameController : MonoBehaviour
 
     public void FirstCircle()
     {
-        if (EndlessLevel.Instance.intQueue.Count != 0)
-        {
-            firstID = EndlessLevel.Instance.intQueue[1];
-            setNextCircleEvent?.Invoke(firstID--);
-        }
-        else if (EndlessLevel.Instance.intQueue.Count == 0)
+        if (EndlessLevel.Instance == null) return;
+        var queue = EndlessLevel.Instance.intQueue;
+        if (queue == null || queue.Count == 0)
         {
             firstID = 0;
             Debug.LogWarning($"setNextCircleEvent?.Invoke({firstID})");
             setNextCircleEvent?.Invoke(firstID);
+            return;
         }
+
+        // Next 预告取队列里的第二颗；队列只剩一颗时退化成第一颗，避免越界
+        int nextIndex = queue.Count > 1 ? 1 : 0;
+        firstID = queue[nextIndex];
+        setNextCircleEvent?.Invoke(firstID--);
     }
     public void ChangeItem()
     {
@@ -242,9 +261,17 @@ public class IngameController : MonoBehaviour
     }
     public void GameOver()
     {
-        isGameOver = !isGameOver;
-        Debug.Log("GameOver" + isGameOver);
-        player.gameObject.SetActive(false);
-        gameOverEvent?.Invoke(isGameOver);
+        // 原来这里是 isGameOver = !isGameOver（取反），只要被调用两次就会「死 -> 活」来回跳。
+        // 改成幂等：已经在死亡状态就直接返回，保证一次死亡只弹一次面板。
+        if (isGameOver)
+        {
+            Debug.Log("[死亡] 已在死亡状态，忽略重复触发");
+            return;
+        }
+
+        isGameOver = true;
+        Debug.Log("GameOver true");
+        if (player != null) player.gameObject.SetActive(false);
+        gameOverEvent?.Invoke(true);
     }
 }

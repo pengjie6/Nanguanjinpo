@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   records:
   - id: 0
-    spriteName: item_shake
-    type: 0
-    itemName: shake
+    spriteName: coin
+    type: 1
+    itemName: gold
     totalItem: 5
   - id: 1
     spriteName: coin
@@ -24,9 +24,9 @@ MonoBehaviour:
     itemName: gold
     totalItem: 50
   - id: 2
-    spriteName: item_change
+    spriteName: coin
     type: 1
-    itemName: change
+    itemName: gold
     totalItem: 5
   - id: 3
     spriteName: coin
@@ -34,9 +34,9 @@ MonoBehaviour:
     itemName: gold
     totalItem: 100
   - id: 4
-    spriteName: item_Burst
+    spriteName: coin
     type: 1
-    itemName: burst
+    itemName: gold
     totalItem: 5
   - id: 5
     spriteName: coin
@@ -46,5 +46,5 @@ MonoBehaviour:
   - id: 6
     spriteName: 11_Chinesefood
     type: 1
-    itemName: 11_Chinesefood
-    totalItem: 1
+    itemName: jackpot
+    totalItem: 1000

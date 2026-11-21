@@ -14,9 +14,17 @@ public class DailyClaimBtn : MonoBehaviour
 
     private void OnEnable()
     {
+        // 弹窗常驻，每次打开都会 OnEnable：先清再挂，避免点击一次重复发奖
+        claim.onClick.RemoveListener(ClaimBtn);
+        ads.onClick.RemoveListener(AdsBtn);
         claim.onClick.AddListener(ClaimBtn);
         ads.onClick.AddListener(AdsBtn);
 
+    }
+    private void OnDisable()
+    {
+        claim.onClick.RemoveListener(ClaimBtn);
+        ads.onClick.RemoveListener(AdsBtn);
     }
     public void CheckButtonType()
     {

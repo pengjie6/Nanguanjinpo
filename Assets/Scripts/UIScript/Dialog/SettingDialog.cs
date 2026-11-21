@@ -38,6 +38,11 @@ public class SettingDialog : BaseDialog
     {
         base.OnStartShowDialog();
         IngameController.instance.isPause = true;
+
+        // 插屏必须放在最前面：原来这句在 `if (EndlessLevel.Instance == null) return;`
+        // 之后，主界面（没有 EndlessLevel）点设置会直接 return，广告一次都不播。
+        ZenSDK.instance.ShowFullScreen();
+
         if (EndlessLevel.Instance == null) return;
         if (EndlessLevel.Instance.main != null)
         {
@@ -47,7 +52,6 @@ public class SettingDialog : BaseDialog
         {
             //Player.instance.gameObject.SetActive(false);
         }
-        ZenSDK.instance.ShowFullScreen();
     }
     public override void OnEndHideDialog()
     {

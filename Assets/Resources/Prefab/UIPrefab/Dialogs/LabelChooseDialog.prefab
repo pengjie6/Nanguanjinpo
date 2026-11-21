@@ -1943,9 +1943,9 @@ RectTransform:
   - {fileID: 2690629306893058171}
   - {fileID: 8211767006770183564}
   - {fileID: 8816738944496352931}
-  - {fileID: 1738921082449155254}
   - {fileID: 380947630301698219}
   - {fileID: 6310697786425037284}
+  - {fileID: 1738921082449155254}
   m_Father: {fileID: 6940327179842211578}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -3224,7 +3224,7 @@ MonoBehaviour:
   tabPlay: {fileID: 2498427932204594182}
   tabLeaderBoard: {fileID: 3902831534472559868}
   gold_lb: {fileID: 8439338466971876720}
-  jiliRewardGold: 100
+  jiliRewardGold: 1000
   onGoldChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -3369,7 +3369,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 014834e5234427946856378c7063cd45, type: 3}
+  m_Sprite: {fileID: 21300000, guid: e758f47aa522b174d966837f0757cf96, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3747,6 +3747,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 972148382070403669}
     m_Modifications:
+    - target: {fileID: 168988450965913607, guid: 45c5541ea8cbd194f8138524693fa094, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: e2bb920a267353349bc14eca387745d1, type: 3}
     - target: {fileID: 441734603266637188, guid: 45c5541ea8cbd194f8138524693fa094, type: 3}
       propertyPath: m_Name
       value: cebianPanel
@@ -3786,7 +3790,7 @@ PrefabInstance:
     - target: {fileID: 2355152399712804049, guid: 45c5541ea8cbd194f8138524693fa094, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 9f4f11ad4485bf245bb4f8a5a5e44088, type: 3}
+      objectReference: {fileID: 21300000, guid: 4260e650c578adb409e08966658a02fd, type: 3}
     - target: {fileID: 8793823573447025109, guid: 45c5541ea8cbd194f8138524693fa094, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

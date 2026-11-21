@@ -55,9 +55,25 @@ public class Player : MonoBehaviour
             rightCamPos = CameraMain.instance.GetRight();
         }
     }
-    private void OnDisable()
+    // 注意：这里原来是 OnDisable。
+    // 死亡时 IngameController.GameOver() 会 player.SetActive(false) 把玩家临时隐藏，
+    // 那一下就触发了 OnDisable，把 EndlessLevel 挂在 onCircleDropped 上的
+    // SpawnNewAfterDrop 一起摘掉了。复活后没人再监听「水果已掉落」，
+    // 于是 main 一直指向已回池的那颗水果（inactive），表现就是「爪子空了」，
+    // 而且之后每颗水果掉完都不会再补新的。
+    // 事件只在真正销毁时清理。
+    private void OnDestroy()
     {
-        onCircleDropped.RemoveAllListeners();
+        if (onCircleDropped != null) onCircleDropped.RemoveAllListeners();
+    }
+
+    /// <summary>
+    /// 清空玩家手上这颗水果的引用（复活重建时调用），
+    /// 避免第一次触摸操作到已经回收到对象池里的僵尸对象。
+    /// </summary>
+    public void ClearMainCircleRef()
+    {
+        mainCircle = null;
     }
     // Update is called once per frame
     void Update()

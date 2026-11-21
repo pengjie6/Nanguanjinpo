@@ -22,7 +22,12 @@ public class BoxItem : MonoBehaviour
     public void OnEnable()
     {
         onClickAction = confirmBtnType.onClickAction;
+        onClickAction.RemoveListener(ButtonEvent);
         onClickAction.AddListener(ButtonEvent);
+    }
+    public void OnDisable()
+    {
+        onClickAction?.RemoveListener(ButtonEvent);
     }
     public void InitSkin(int skinType, bool isOwned, bool isDisableWall)
     {
@@ -119,10 +124,14 @@ public class BoxItem : MonoBehaviour
 
             SetItemUnquiped();
         };
+
+        // 与商店卡片/衣柜卡片保持同一套数值：广告领取显示皮肤名，购买显示价格
+        param.cost = intCost;
+        param.amount_lb = skinName_lb != null ? skinName_lb.text : null;
+        param.cost_lb = intCost > 0 ? intCost.ToString() : null;
+
         if ((confirmBtnType.Btntype.Equals(ButtonType.Buy)) && goldHave >= intCost)
         {
-            param.cost = intCost;
-            param.cost_lb = intCost.ToString();
             param.plaintext = "确定购买这个礼包吗";
             DialogManager.Instance.ShowDialog(DialogIndex.BuyConfirmDialog, param);
         }
