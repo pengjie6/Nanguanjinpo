@@ -26,7 +26,7 @@ public static class ItemTypeExtension
             case ItemType.HAMMER: return "锤子";
             case ItemType.ROTATE: return "旋转";
             case ItemType.CHANGE: return "交换";
-            case ItemType.FRUITSKIN: return "水果皮肤";
+            case ItemType.FRUITSKIN: return "宝石皮肤";
             case ItemType.BOXSKIN: return "箱子皮肤";
             default: return type.ToString();
         }

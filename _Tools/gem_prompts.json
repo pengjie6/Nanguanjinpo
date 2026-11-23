@@ -1,0 +1,794 @@
+[
+ {
+  "name": "gem_amethyst_01",
+  "prompt": "exactly one single purple amethyst crystal, a tiny scattered pile of small shards, color palette violet purple and lilac, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "01_FRUIT",
+  "src_name": "1_Fruit"
+ },
+ {
+  "name": "gem_amethyst_02",
+  "prompt": "exactly one single purple amethyst crystal, one small rough uncut stone, color palette violet purple and lilac, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "01_FRUIT",
+  "src_name": "2_Fruit"
+ },
+ {
+  "name": "gem_amethyst_03",
+  "prompt": "exactly one single purple amethyst crystal, one small tumbled polished stone, color palette violet purple and lilac, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "01_FRUIT",
+  "src_name": "3_Fruit"
+ },
+ {
+  "name": "gem_amethyst_04",
+  "prompt": "exactly one single purple amethyst crystal, one twin double crystal formation, color palette violet purple and lilac, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "01_FRUIT",
+  "src_name": "4_Fruit"
+ },
+ {
+  "name": "gem_amethyst_05",
+  "prompt": "exactly one single purple amethyst crystal, one medium pointed crystal standing up, color palette violet purple and lilac, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "01_FRUIT",
+  "src_name": "5_Fruit"
+ },
+ {
+  "name": "gem_amethyst_06",
+  "prompt": "exactly one single purple amethyst crystal, one medium round faceted gemstone, color palette violet purple and lilac, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "01_FRUIT",
+  "src_name": "6_Fruit"
+ },
+ {
+  "name": "gem_amethyst_07",
+  "prompt": "exactly one single purple amethyst crystal, one large multi-pointed crystal cluster, color palette violet purple and lilac, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "01_FRUIT",
+  "src_name": "7_Fruit"
+ },
+ {
+  "name": "gem_amethyst_08",
+  "prompt": "exactly one single purple amethyst crystal, one large oval faceted gemstone, color palette violet purple and lilac, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "01_FRUIT",
+  "src_name": "8_Fruit"
+ },
+ {
+  "name": "gem_amethyst_09",
+  "prompt": "exactly one single purple amethyst crystal, one very large brilliant sparkle gem, color palette violet purple and lilac, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "01_FRUIT",
+  "src_name": "9_Fruit"
+ },
+ {
+  "name": "gem_amethyst_10",
+  "prompt": "exactly one single purple amethyst crystal, one huge ornate gem set in a small gold crown, color palette violet purple and lilac, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "01_FRUIT",
+  "src_name": "10_Fruit"
+ },
+ {
+  "name": "gem_amethyst_11",
+  "prompt": "exactly one single purple amethyst crystal, one legendary giant glowing gem surrounded by tiny sparkles, color palette violet purple and lilac, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "01_FRUIT",
+  "src_name": "11_Fruit"
+ },
+ {
+  "name": "gem_cut_01",
+  "prompt": "exactly one single faceted cut gemstone, a tiny scattered pile of small shards, color palette sparkling magenta and violet, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "02_Fruit slice",
+  "src_name": null
+ },
+ {
+  "name": "gem_cut_02",
+  "prompt": "exactly one single faceted cut gemstone, one small rough uncut stone, color palette sparkling magenta and violet, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "02_Fruit slice",
+  "src_name": null
+ },
+ {
+  "name": "gem_cut_03",
+  "prompt": "exactly one single faceted cut gemstone, one small tumbled polished stone, color palette sparkling magenta and violet, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "02_Fruit slice",
+  "src_name": null
+ },
+ {
+  "name": "gem_cut_04",
+  "prompt": "exactly one single faceted cut gemstone, one twin double crystal formation, color palette sparkling magenta and violet, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "02_Fruit slice",
+  "src_name": null
+ },
+ {
+  "name": "gem_cut_05",
+  "prompt": "exactly one single faceted cut gemstone, one medium pointed crystal standing up, color palette sparkling magenta and violet, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "02_Fruit slice",
+  "src_name": null
+ },
+ {
+  "name": "gem_cut_06",
+  "prompt": "exactly one single faceted cut gemstone, one medium round faceted gemstone, color palette sparkling magenta and violet, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "02_Fruit slice",
+  "src_name": null
+ },
+ {
+  "name": "gem_cut_07",
+  "prompt": "exactly one single faceted cut gemstone, one large multi-pointed crystal cluster, color palette sparkling magenta and violet, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "02_Fruit slice",
+  "src_name": null
+ },
+ {
+  "name": "gem_cut_08",
+  "prompt": "exactly one single faceted cut gemstone, one large oval faceted gemstone, color palette sparkling magenta and violet, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "02_Fruit slice",
+  "src_name": null
+ },
+ {
+  "name": "gem_cut_09",
+  "prompt": "exactly one single faceted cut gemstone, one very large brilliant sparkle gem, color palette sparkling magenta and violet, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "02_Fruit slice",
+  "src_name": null
+ },
+ {
+  "name": "gem_cut_10",
+  "prompt": "exactly one single faceted cut gemstone, one huge ornate gem set in a small gold crown, color palette sparkling magenta and violet, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "02_Fruit slice",
+  "src_name": null
+ },
+ {
+  "name": "gem_cut_11",
+  "prompt": "exactly one single faceted cut gemstone, one legendary giant glowing gem surrounded by tiny sparkles, color palette sparkling magenta and violet, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "02_Fruit slice",
+  "src_name": null
+ },
+ {
+  "name": "gem_mineral_01",
+  "prompt": "exactly one single raw mineral crystal formation, a tiny scattered pile of small shards, color palette teal and turquoise, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "03_Donut",
+  "src_name": null
+ },
+ {
+  "name": "gem_mineral_02",
+  "prompt": "exactly one single raw mineral crystal formation, one small rough uncut stone, color palette teal and turquoise, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "03_Donut",
+  "src_name": null
+ },
+ {
+  "name": "gem_mineral_03",
+  "prompt": "exactly one single raw mineral crystal formation, one small tumbled polished stone, color palette teal and turquoise, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "03_Donut",
+  "src_name": null
+ },
+ {
+  "name": "gem_mineral_04",
+  "prompt": "exactly one single raw mineral crystal formation, one twin double crystal formation, color palette teal and turquoise, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "03_Donut",
+  "src_name": null
+ },
+ {
+  "name": "gem_mineral_05",
+  "prompt": "exactly one single raw mineral crystal formation, one medium pointed crystal standing up, color palette teal and turquoise, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "03_Donut",
+  "src_name": null
+ },
+ {
+  "name": "gem_mineral_06",
+  "prompt": "exactly one single raw mineral crystal formation, one medium round faceted gemstone, color palette teal and turquoise, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "03_Donut",
+  "src_name": null
+ },
+ {
+  "name": "gem_mineral_07",
+  "prompt": "exactly one single raw mineral crystal formation, one large multi-pointed crystal cluster, color palette teal and turquoise, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "03_Donut",
+  "src_name": null
+ },
+ {
+  "name": "gem_mineral_08",
+  "prompt": "exactly one single raw mineral crystal formation, one large oval faceted gemstone, color palette teal and turquoise, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "03_Donut",
+  "src_name": null
+ },
+ {
+  "name": "gem_mineral_09",
+  "prompt": "exactly one single raw mineral crystal formation, one very large brilliant sparkle gem, color palette teal and turquoise, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "03_Donut",
+  "src_name": null
+ },
+ {
+  "name": "gem_mineral_10",
+  "prompt": "exactly one single raw mineral crystal formation, one huge ornate gem set in a small gold crown, color palette teal and turquoise, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "03_Donut",
+  "src_name": null
+ },
+ {
+  "name": "gem_mineral_11",
+  "prompt": "exactly one single raw mineral crystal formation, one legendary giant glowing gem surrounded by tiny sparkles, color palette teal and turquoise, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "03_Donut",
+  "src_name": null
+ },
+ {
+  "name": "gem_pearl_01",
+  "prompt": "exactly one single pearl resting in an open shell, a tiny scattered pile of small shards, color palette creamy white with soft pink iridescence, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "04_Cookie",
+  "src_name": null
+ },
+ {
+  "name": "gem_pearl_02",
+  "prompt": "exactly one single pearl resting in an open shell, one small rough uncut stone, color palette creamy white with soft pink iridescence, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "04_Cookie",
+  "src_name": null
+ },
+ {
+  "name": "gem_pearl_03",
+  "prompt": "exactly one single pearl resting in an open shell, one small tumbled polished stone, color palette creamy white with soft pink iridescence, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "04_Cookie",
+  "src_name": null
+ },
+ {
+  "name": "gem_pearl_04",
+  "prompt": "exactly one single pearl resting in an open shell, one twin double crystal formation, color palette creamy white with soft pink iridescence, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "04_Cookie",
+  "src_name": null
+ },
+ {
+  "name": "gem_pearl_05",
+  "prompt": "exactly one single pearl resting in an open shell, one medium pointed crystal standing up, color palette creamy white with soft pink iridescence, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "04_Cookie",
+  "src_name": null
+ },
+ {
+  "name": "gem_pearl_06",
+  "prompt": "exactly one single pearl resting in an open shell, one medium round faceted gemstone, color palette creamy white with soft pink iridescence, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "04_Cookie",
+  "src_name": null
+ },
+ {
+  "name": "gem_pearl_07",
+  "prompt": "exactly one single pearl resting in an open shell, one large multi-pointed crystal cluster, color palette creamy white with soft pink iridescence, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "04_Cookie",
+  "src_name": null
+ },
+ {
+  "name": "gem_pearl_08",
+  "prompt": "exactly one single pearl resting in an open shell, one large oval faceted gemstone, color palette creamy white with soft pink iridescence, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "04_Cookie",
+  "src_name": null
+ },
+ {
+  "name": "gem_pearl_09",
+  "prompt": "exactly one single pearl resting in an open shell, one very large brilliant sparkle gem, color palette creamy white with soft pink iridescence, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "04_Cookie",
+  "src_name": null
+ },
+ {
+  "name": "gem_pearl_10",
+  "prompt": "exactly one single pearl resting in an open shell, one huge ornate gem set in a small gold crown, color palette creamy white with soft pink iridescence, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "04_Cookie",
+  "src_name": null
+ },
+ {
+  "name": "gem_pearl_11",
+  "prompt": "exactly one single pearl resting in an open shell, one legendary giant glowing gem surrounded by tiny sparkles, color palette creamy white with soft pink iridescence, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "04_Cookie",
+  "src_name": null
+ },
+ {
+  "name": "gem_star_01",
+  "prompt": "exactly one single glowing star crystal shard, a tiny scattered pile of small shards, color palette bright cyan blue, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "05_Candy",
+  "src_name": null
+ },
+ {
+  "name": "gem_star_02",
+  "prompt": "exactly one single glowing star crystal shard, one small rough uncut stone, color palette bright cyan blue, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "05_Candy",
+  "src_name": null
+ },
+ {
+  "name": "gem_star_03",
+  "prompt": "exactly one single glowing star crystal shard, one small tumbled polished stone, color palette bright cyan blue, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "05_Candy",
+  "src_name": null
+ },
+ {
+  "name": "gem_star_04",
+  "prompt": "exactly one single glowing star crystal shard, one twin double crystal formation, color palette bright cyan blue, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "05_Candy",
+  "src_name": null
+ },
+ {
+  "name": "gem_star_05",
+  "prompt": "exactly one single glowing star crystal shard, one medium pointed crystal standing up, color palette bright cyan blue, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "05_Candy",
+  "src_name": null
+ },
+ {
+  "name": "gem_star_06",
+  "prompt": "exactly one single glowing star crystal shard, one medium round faceted gemstone, color palette bright cyan blue, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "05_Candy",
+  "src_name": null
+ },
+ {
+  "name": "gem_star_07",
+  "prompt": "exactly one single glowing star crystal shard, one large multi-pointed crystal cluster, color palette bright cyan blue, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "05_Candy",
+  "src_name": null
+ },
+ {
+  "name": "gem_star_08",
+  "prompt": "exactly one single glowing star crystal shard, one large oval faceted gemstone, color palette bright cyan blue, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "05_Candy",
+  "src_name": null
+ },
+ {
+  "name": "gem_star_09",
+  "prompt": "exactly one single glowing star crystal shard, one very large brilliant sparkle gem, color palette bright cyan blue, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "05_Candy",
+  "src_name": null
+ },
+ {
+  "name": "gem_star_10",
+  "prompt": "exactly one single glowing star crystal shard, one huge ornate gem set in a small gold crown, color palette bright cyan blue, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "05_Candy",
+  "src_name": null
+ },
+ {
+  "name": "gem_star_11",
+  "prompt": "exactly one single glowing star crystal shard, one legendary giant glowing gem surrounded by tiny sparkles, color palette bright cyan blue, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "05_Candy",
+  "src_name": null
+ },
+ {
+  "name": "gem_meteor_01",
+  "prompt": "exactly one single meteorite space stone, a tiny scattered pile of small shards, color palette charcoal gray with purple glow, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "06_Fastfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_meteor_02",
+  "prompt": "exactly one single meteorite space stone, one small rough uncut stone, color palette charcoal gray with purple glow, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "06_Fastfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_meteor_03",
+  "prompt": "exactly one single meteorite space stone, one small tumbled polished stone, color palette charcoal gray with purple glow, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "06_Fastfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_meteor_04",
+  "prompt": "exactly one single meteorite space stone, one twin double crystal formation, color palette charcoal gray with purple glow, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "06_Fastfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_meteor_05",
+  "prompt": "exactly one single meteorite space stone, one medium pointed crystal standing up, color palette charcoal gray with purple glow, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "06_Fastfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_meteor_06",
+  "prompt": "exactly one single meteorite space stone, one medium round faceted gemstone, color palette charcoal gray with purple glow, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "06_Fastfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_meteor_07",
+  "prompt": "exactly one single meteorite space stone, one large multi-pointed crystal cluster, color palette charcoal gray with purple glow, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "06_Fastfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_meteor_08",
+  "prompt": "exactly one single meteorite space stone, one large oval faceted gemstone, color palette charcoal gray with purple glow, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "06_Fastfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_meteor_09",
+  "prompt": "exactly one single meteorite space stone, one very large brilliant sparkle gem, color palette charcoal gray with purple glow, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "06_Fastfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_meteor_10",
+  "prompt": "exactly one single meteorite space stone, one huge ornate gem set in a small gold crown, color palette charcoal gray with purple glow, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "06_Fastfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_meteor_11",
+  "prompt": "exactly one single meteorite space stone, one legendary giant glowing gem surrounded by tiny sparkles, color palette charcoal gray with purple glow, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "06_Fastfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_rune_01",
+  "prompt": "exactly one single carved rune stone talisman, a tiny scattered pile of small shards, color palette deep indigo with gold runes, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "07_Japanfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_rune_02",
+  "prompt": "exactly one single carved rune stone talisman, one small rough uncut stone, color palette deep indigo with gold runes, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "07_Japanfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_rune_03",
+  "prompt": "exactly one single carved rune stone talisman, one small tumbled polished stone, color palette deep indigo with gold runes, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "07_Japanfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_rune_04",
+  "prompt": "exactly one single carved rune stone talisman, one twin double crystal formation, color palette deep indigo with gold runes, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "07_Japanfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_rune_05",
+  "prompt": "exactly one single carved rune stone talisman, one medium pointed crystal standing up, color palette deep indigo with gold runes, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "07_Japanfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_rune_06",
+  "prompt": "exactly one single carved rune stone talisman, one medium round faceted gemstone, color palette deep indigo with gold runes, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "07_Japanfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_rune_07",
+  "prompt": "exactly one single carved rune stone talisman, one large multi-pointed crystal cluster, color palette deep indigo with gold runes, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "07_Japanfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_rune_08",
+  "prompt": "exactly one single carved rune stone talisman, one large oval faceted gemstone, color palette deep indigo with gold runes, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "07_Japanfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_rune_09",
+  "prompt": "exactly one single carved rune stone talisman, one very large brilliant sparkle gem, color palette deep indigo with gold runes, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "07_Japanfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_rune_10",
+  "prompt": "exactly one single carved rune stone talisman, one huge ornate gem set in a small gold crown, color palette deep indigo with gold runes, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "07_Japanfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_rune_11",
+  "prompt": "exactly one single carved rune stone talisman, one legendary giant glowing gem surrounded by tiny sparkles, color palette deep indigo with gold runes, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "07_Japanfood",
+  "src_name": null
+ },
+ {
+  "name": "gem_rainbow_01",
+  "prompt": "exactly one single rainbow prism crystal, a tiny scattered pile of small shards, color palette full spectrum rainbow colors, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "08_Chinese food",
+  "src_name": null
+ },
+ {
+  "name": "gem_rainbow_02",
+  "prompt": "exactly one single rainbow prism crystal, one small rough uncut stone, color palette full spectrum rainbow colors, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "08_Chinese food",
+  "src_name": null
+ },
+ {
+  "name": "gem_rainbow_03",
+  "prompt": "exactly one single rainbow prism crystal, one small tumbled polished stone, color palette full spectrum rainbow colors, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "08_Chinese food",
+  "src_name": null
+ },
+ {
+  "name": "gem_rainbow_04",
+  "prompt": "exactly one single rainbow prism crystal, one twin double crystal formation, color palette full spectrum rainbow colors, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "08_Chinese food",
+  "src_name": null
+ },
+ {
+  "name": "gem_rainbow_05",
+  "prompt": "exactly one single rainbow prism crystal, one medium pointed crystal standing up, color palette full spectrum rainbow colors, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "08_Chinese food",
+  "src_name": null
+ },
+ {
+  "name": "gem_rainbow_06",
+  "prompt": "exactly one single rainbow prism crystal, one medium round faceted gemstone, color palette full spectrum rainbow colors, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "08_Chinese food",
+  "src_name": null
+ },
+ {
+  "name": "gem_rainbow_07",
+  "prompt": "exactly one single rainbow prism crystal, one large multi-pointed crystal cluster, color palette full spectrum rainbow colors, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "08_Chinese food",
+  "src_name": null
+ },
+ {
+  "name": "gem_rainbow_08",
+  "prompt": "exactly one single rainbow prism crystal, one large oval faceted gemstone, color palette full spectrum rainbow colors, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "08_Chinese food",
+  "src_name": null
+ },
+ {
+  "name": "gem_rainbow_09",
+  "prompt": "exactly one single rainbow prism crystal, one very large brilliant sparkle gem, color palette full spectrum rainbow colors, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "08_Chinese food",
+  "src_name": null
+ },
+ {
+  "name": "gem_rainbow_10",
+  "prompt": "exactly one single rainbow prism crystal, one huge ornate gem set in a small gold crown, color palette full spectrum rainbow colors, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "08_Chinese food",
+  "src_name": null
+ },
+ {
+  "name": "gem_rainbow_11",
+  "prompt": "exactly one single rainbow prism crystal, one legendary giant glowing gem surrounded by tiny sparkles, color palette full spectrum rainbow colors, cute stylized game icon",
+  "w": 222,
+  "h": 222,
+  "negative": "multiple separate items, many objects, duplicate copies, grid, collage, collection, set, pattern, tiling, text, letters, watermark",
+  "folder": "08_Chinese food",
+  "src_name": null
+ }
+]

@@ -54,22 +54,23 @@ public class SkinItem : MonoBehaviour
     {
         switch (name)
         {
-            case "fruitskin": return "水果皮肤";
+            case "fruitskin": return "宝石皮肤";
             case "boxskin": return "箱子皮肤";
             case "gold": return "金币";
             case "hammer": return "锤子";
             case "rotate": return "旋转";
             case "change": return "交换";
 
-            // 水果皮肤主题（ItemConfig.asset 中 type=4 的 8 套）
-            case "Default": return "经典水果";
-            case "Slice": return "水果切片";
-            case "Donut": return "甜甜圈";
-            case "Cookie": return "曲奇饼干";
-            case "Candy": return "糖果";
-            case "Fastfood": return "快餐美食";
-            case "Japanfood": return "日式料理";
-            case "Chinesefood": return "中华料理";
+            // 宝石皮肤主题（ItemConfig.asset 中 type=4 的 8 套）
+            // 括号里是对应的宝石色系，换色换皮时对照 _Tools/gem_render.py 的 FAMILIES
+            case "Default": return "紫水晶";      // amethyst
+            case "Slice": return "红宝石";        // ruby
+            case "Donut": return "祖母绿";        // emerald
+            case "Cookie": return "珍珠晶";       // pearl
+            case "Candy": return "蓝宝石";        // sapphire
+            case "Fastfood": return "陨石晶";     // meteor
+            case "Japanfood": return "黄金矿";    // gold
+            case "Chinesefood": return "玫红晶";  // magenta
 
             default: return name;
         }

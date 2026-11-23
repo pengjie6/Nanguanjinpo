@@ -1,0 +1,1821 @@
+[
+ {
+  "path": "Assets/Materials/cloud_2x2_hard.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Materials/cloud_2x2_hard.mat"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/01_FRUIT/10_Fruit.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/01_FRUIT/11_Fruit.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/01_FRUIT/1_Fruit.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/01_FRUIT/2_Fruit.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/01_FRUIT/3_Fruit.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/01_FRUIT/4_Fruit.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/01_FRUIT/5_Fruit.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/01_FRUIT/6_Fruit.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/01_FRUIT/7_Fruit.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/01_FRUIT/8_Fruit.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/01_FRUIT/9_Fruit.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/02_Fruit slice/10_Slice.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/02_Fruit slice/11_Slice.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/02_Fruit slice/1_Slice.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/02_Fruit slice/2_Slice.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/02_Fruit slice/3_Slice.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/02_Fruit slice/4_Slice.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/02_Fruit slice/5_Slice.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/02_Fruit slice/6_Slice.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/02_Fruit slice/7_Slice.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/02_Fruit slice/8_Slice.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/02_Fruit slice/9_Slice.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/03_Donut/10_Donut.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/03_Donut/11_Donut.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/03_Donut/1_Donut.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/03_Donut/2_Donut.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/03_Donut/3_Donut.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/03_Donut/4_Donut.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/03_Donut/5_Donut.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/03_Donut/6_Donut.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/03_Donut/7_Donut.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/03_Donut/8_Donut.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/03_Donut/9_Donut.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/04_Cookie/10_Cookie.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/04_Cookie/11_Cookie.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/04_Cookie/1_Cookie.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/04_Cookie/2_Cookie.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/04_Cookie/3_Cookie.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/04_Cookie/4_Cookie.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/04_Cookie/5_Cookie.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/04_Cookie/6_Cookie.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/04_Cookie/7_Cookie.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/04_Cookie/8_Cookie.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/04_Cookie/9_Cookie.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/04_Cookie/CookieGray.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/05_Candy/10_Candy.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/05_Candy/11_Candy.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/05_Candy/1_Candy.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/05_Candy/2_Candy.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/05_Candy/3_Candy.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/05_Candy/4_Candy.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/05_Candy/5_Candy.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/05_Candy/6_Candy.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/05_Candy/7_Candy.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/05_Candy/8_Candy.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/05_Candy/9_Candy.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/05_Candy/CandyGray.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/06_Fastfood/10_Fastfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/06_Fastfood/11_Fastfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/06_Fastfood/1_Fastfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/06_Fastfood/2_Fastfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/06_Fastfood/3_Fastfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/06_Fastfood/4_Fastfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/06_Fastfood/5_Fastfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/06_Fastfood/6_Fastfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/06_Fastfood/7_Fastfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/06_Fastfood/8_Fastfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/06_Fastfood/9_Fastfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/06_Fastfood/FastfoodGray.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/07_Japanfood/10_Japanfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/07_Japanfood/11_Japanfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/07_Japanfood/1_Japanfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/07_Japanfood/2_Japanfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/07_Japanfood/3_Japanfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/07_Japanfood/4_Japanfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/07_Japanfood/5_Japanfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/07_Japanfood/6_Japanfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/07_Japanfood/7_Japanfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/07_Japanfood/8_Japanfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/07_Japanfood/9_Japanfood.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/07_Japanfood/JapanfoodGray.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/08_Chinese food/10_Chinese food.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/08_Chinese food/11_Chinese food.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/08_Chinese food/1_Chinese food.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/08_Chinese food/2_Chinese food.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/08_Chinese food/3_Chinese food.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/08_Chinese food/4_Chinese food.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/08_Chinese food/5_Chinese food.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/08_Chinese food/6_Chinese food.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/08_Chinese food/7_Chinese food.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/08_Chinese food/8_Chinese food.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/08_Chinese food/9_Chinese food.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/FOOD MERGE_ITEM/08_Chinese food/ChinesefoodGray.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/Candy.png",
+  "guid_refs": 2,
+  "name_refs": 1,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/CandyGray.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/Chinesefood.png",
+  "guid_refs": 2,
+  "name_refs": 1,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/ChinesefoodGray.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/Cookie.png",
+  "guid_refs": 2,
+  "name_refs": 1,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/CookieGray.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/Default.png",
+  "guid_refs": 3,
+  "name_refs": 4,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Resources/Prefab/UIPrefab/SkinItemPrefab.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/DefaultGray.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/SkinItemPrefab.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/Donut.png",
+  "guid_refs": 2,
+  "name_refs": 1,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/DonutGray.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/Fastfood.png",
+  "guid_refs": 2,
+  "name_refs": 1,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/FastfoodGray.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/Japanfood.png",
+  "guid_refs": 2,
+  "name_refs": 1,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/JapanfoodGray.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/Slice.png",
+  "guid_refs": 2,
+  "name_refs": 1,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/Shop/SliceGray.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/10_spin/BG_shop.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/ShopView.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Views/SpinView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/10_spin/arrow.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/SpinView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/10_spin/de.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/SpinView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/10_spin/spin.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/SpinView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/10_spin/spin_s.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/SpinView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/11_shop/btn_green_shop.png",
+  "guid_refs": 3,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/ConfimButton.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Scroll View.prefab",
+   "Assets/Resources/Prefab/UIPrefab/ShopItemTemplate.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/11_shop/coin.png",
+  "guid_refs": 3,
+  "name_refs": 7,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Resources/Prefab/UIPrefab/DailyItem.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/11_shop/p_removeADS.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/ShopView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/11_shop/p_shop_s.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/ShopItemTemplate.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/12_Rank(menu)/coin.png",
+  "guid_refs": 0,
+  "name_refs": 7,
+  "referenced_by": []
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/12_Rank(menu)/icon_trophy_choose.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/12_Rank(menu)/p_rank_L.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/RankView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/12_Rank(menu)/p_rank_choose.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/RankView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/12_Rank(menu)/p_rank_user_yel.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/RankLabel.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/BG_default.png",
+  "guid_refs": 4,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Resources/Prefab/UIPrefab/BoxSkin.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Views/LoadingView.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Views/MainScreenView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/btn_blue_c.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/caygap.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/Player.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/icon_all.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/icon_rate.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/icon_setting.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/icon_skin.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/item_Burst.png",
+  "guid_refs": 3,
+  "name_refs": 1,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/item_change.png",
+  "guid_refs": 3,
+  "name_refs": 1,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/item_shake.png",
+  "guid_refs": 3,
+  "name_refs": 1,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/line.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/Line.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/noti.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/p_allsetting.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/p_item.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/p_next.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/pool_default.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/Wall.prefab",
+   "Assets/Resources/Prefab/UIPrefab/BoxSkin.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/1_gameplay/vong_lv.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/2_revive/Loadbar 1.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/LoadingView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/2_revive/Loadbar.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/LoadingView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/2_revive/btn_green.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/ReviveDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/2_revive/btn_quit.png",
+  "guid_refs": 5,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/DailyRewardDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LoseDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/RateDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/ReviveDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/2_revive/btn_red.png",
+  "guid_refs": 3,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/BuyConfirmDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/ItemConfirmDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/ReviveDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/2_revive/icon_Ad.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/ConfimButton.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/ReviveDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/3_lose/btn_home.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LoseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/3_lose/btn_rank.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LoseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/3_lose/btn_reset.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LoseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/3_lose/popup_boardwood_L.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LoseDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/ReviveDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/btn_green_S.png",
+  "guid_refs": 3,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/RateDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Views/MainScreenView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/btn_red_S.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/btn_white.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Views/GamePlayView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/btn_yellow_s.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/icon_arrow.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/icon_home.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/icon_language.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/icon_music.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/icon_music_off.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/icon_play.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/icon_reset.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/icon_sound.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/icon_vibration.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/icon_volume_mute.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/p_language.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/5_setting/popup_boardwood.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/SettingDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/btn_.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/btn_blue_s.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/choose.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/coin.png",
+  "guid_refs": 4,
+  "name_refs": 7,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/ConfimButton.prefab",
+   "Assets/Resources/Prefab/UIPrefab/ShopItemTemplate.prefab",
+   "Assets/Resources/Prefab/UIPrefab/SpinItem.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/icon_dailygift.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/MainScreenView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/icon_home.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/icon_home_choose.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/icon_setting.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/icon_shop.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/icon_skin.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/icon_trophy.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/p_bottom.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/7_menu/p_coin.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/8_dailygift/btn_green.png",
+  "guid_refs": 4,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/BuyConfirmDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/DailyRewardDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/ItemConfirmDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Views/SpinView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/8_dailygift/popup_boardwood.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/DailyRewardDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/8_dailygift/popup_paper.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/DailyItem.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/8_dailygift/popup_paper_L.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/LastDailyItem.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/8_dailygift/popup_paper_L_grey.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/LastDailyItem.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/8_dailygift/popup_paper_grey.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/DailyItem.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/8_dailygift/popup_paper_take.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/DailyItem.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/8_dailygift/tick.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/DailyItem.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/BG_skin.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/ItemConfirmDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Views/WardrobeView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/btn_blue_s.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/ConfimButton.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/btn_green_ads.png",
+  "guid_refs": 4,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/ShopItemTemplate.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/BuyConfirmDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/DailyRewardDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/ItemConfirmDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/btn_yellow_s.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/ConfimButton.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/icon_check.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/ConfimButton.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/icon_skin_choose.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/LabelChooseDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/landscape.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/SkinItemPrefab.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/maiche.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/WardrobeView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/p_BG.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/WardrobeView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/p_boardwood_skin.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/WardrobeView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/p_skin.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/WardrobeView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/p_skin_grey.png",
+  "guid_refs": 2,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/BoxSkin.prefab",
+   "Assets/Resources/Prefab/UIPrefab/SkinItemPrefab.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/p_skin_ngang.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/SkinItemPrefab.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/p_skin_white.png",
+  "guid_refs": 3,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/BoxSkin.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/BuyConfirmDialog.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Dialogs/ItemConfirmDialog.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/p_skin_yellow.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/BoxSkin.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/UI_FoodMerge/9_skin/p_unchoose__skin.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/UIPrefab/Views/WardrobeView.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/body.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/Player.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/exp_logo_fuit/logo_foodmerge.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Sprites/exp_logo_fuit/logo_foodmerge_Material.mat"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/grab_left.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/Player.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/grab_right.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/Player.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/icons8-target-60.png",
+  "guid_refs": 1,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/CircleObject.prefab"
+  ]
+ },
+ {
+  "path": "Assets/Resources/Sprites/jackpot.png",
+  "guid_refs": 4,
+  "name_refs": 0,
+  "referenced_by": [
+   "Assets/Resources/Prefab/BootLoader.prefab",
+   "Assets/Resources/Prefab/UIPrefab/LastDailyItem.prefab",
+   "Assets/Resources/Prefab/UIPrefab/Views/WardrobeView.prefab",
+   "Assets/Scenes/BootScene.unity"
+  ]
+ }
+]

@@ -36,6 +36,35 @@ public class BoxItem : MonoBehaviour
         this.isDisableWall = isDisableWall;
         CheckSkinIsObtain(isOwned);
     }
+
+    /// <summary>
+    /// 带皮肤主题名的重载：箱子皮肤原来的名字一直是预制体里的占位文字（“厨房”），
+    /// 这里按 ItemConfig 的 skinType 换成对应的中文名。
+    /// </summary>
+    public void InitSkin(int skinType, bool isOwned, bool isDisableWall, string skinTypeName)
+    {
+        if (skinName_lb != null)
+            skinName_lb.text = BoxTypeToChinese(skinTypeName);
+        InitSkin(skinType, isOwned, isDisableWall);
+    }
+
+    private static string BoxTypeToChinese(string skinType)
+    {
+        switch (skinType)
+        {
+            case "default": return "原木宝箱";
+            case "spring": return "春樱宝箱";
+            case "summer": return "夏海宝箱";
+            case "autumm": return "秋叶宝箱";
+            case "autumn": return "秋叶宝箱";
+            case "winter": return "冬雪宝箱";
+            case "halloween": return "万圣宝箱";
+            case "space": return "星空宝箱";
+            case "sky": return "晴空宝箱";
+            case "Candy": return "糖果宝箱";
+            default: return "宝石宝箱";
+        }
+    }
     public void CheckSkinIsObtain(bool isObtain)
     {
         if (isObtain && !isDisableWall)

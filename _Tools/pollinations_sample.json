@@ -1,0 +1,58 @@
+[
+  {
+    "name": "BG_default",
+    "prompt": "portrait background for a casual fruit merge mobile game. Upper two thirds: soft cream white square ceramic wall tiles with very light grout lines. Lower third: light beige wooden floor with faint plank texture. Warm macaron pastel, bright soft lighting, large empty clean space, no objects, no characters, no furniture",
+    "w": 720,
+    "h": 1280,
+    "transparent": false
+  },
+  {
+    "name": "apple",
+    "prompt": "single cute red apple, glossy cartoon style, one soft white highlight on the upper left, small green leaf, on plain pure white background, isolated icon",
+    "w": 222,
+    "h": 222,
+    "transparent": false
+  },
+  {
+    "name": "coin",
+    "prompt": "single golden game coin, soft shiny gold gradient, rounded 3d cartoon look, one highlight on top left, on plain pure white background, isolated icon",
+    "w": 96,
+    "h": 95,
+    "transparent": false
+  },
+  {
+    "name": "p_bottom",
+    "prompt": "long horizontal mobile game bottom navigation bar panel, light cream colored with subtle warm wood grain border, rounded corners, soft inner shading, completely empty inside, no buttons no icons",
+    "w": 720,
+    "h": 131,
+    "transparent": true
+  },
+  {
+    "name": "icon_dailygift",
+    "prompt": "cute gift box icon for daily reward, square yellow box with red ribbon and bow, soft cartoon shading, on plain pure white background, isolated game icon",
+    "w": 160,
+    "h": 138,
+    "transparent": false
+  },
+  {
+    "name": "btn_green",
+    "prompt": "horizontal capsule shaped mobile game button, glossy grass green jelly fill, one soft white highlight on the top, darker green bottom edge, thin darker green outline, empty inside, no text",
+    "w": 217,
+    "h": 94,
+    "transparent": true
+  },
+  {
+    "name": "popup_paper",
+    "prompt": "small square reward card, pale yellow paper texture with tiny warm brown outline, rounded corners, completely empty, no text no icons",
+    "w": 188,
+    "h": 174,
+    "transparent": true
+  },
+  {
+    "name": "icon_setting",
+    "prompt": "cute white gear settings icon, soft cartoon 3d style, gentle gray shading, on plain pure white background, isolated game icon",
+    "w": 72,
+    "h": 72,
+    "transparent": false
+  }
+]

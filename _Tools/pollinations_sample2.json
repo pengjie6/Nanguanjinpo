@@ -1,0 +1,52 @@
+[
+  {
+    "name": "1_Fruit",
+    "prompt": "single cute strawberry, simple flat shape, tiny green leaf on top, a few tiny seeds, friendly and chubby",
+    "w": 222,
+    "h": 222
+  },
+  {
+    "name": "11_Fruit",
+    "prompt": "single cute whole watermelon, round, light green rind with darker green stripes, simple flat shape",
+    "w": 222,
+    "h": 222
+  },
+  {
+    "name": "1_Fastfood",
+    "prompt": "single cute hamburger, bun with sesame seeds, lettuce and cheese layers, simple flat shape",
+    "w": 222,
+    "h": 222
+  },
+  {
+    "name": "coin",
+    "prompt": "single golden coin, round, a small star embossed in the middle, simple flat shape, two tones of gold",
+    "w": 96,
+    "h": 95
+  },
+  {
+    "name": "icon_dailygift",
+    "prompt": "cute square gift box, coral ribbon and bow on top, simple flat shape",
+    "w": 160,
+    "h": 138
+  },
+  {
+    "name": "icon_trophy",
+    "prompt": "cute golden trophy cup, small handles, simple flat shape",
+    "w": 108,
+    "h": 102
+  },
+  {
+    "name": "BG_default",
+    "prompt": "portrait background for a casual fruit merge game: plain soft mint green wall in the upper two thirds, plain pale cream floor in the lower third, a simple horizontal line separating them, very minimal, absolutely empty, no tiles texture, no wood planks",
+    "w": 720,
+    "h": 1280,
+    "style": "bg"
+  },
+  {
+    "name": "BG_skin",
+    "prompt": "portrait background for a casual game skin selection page: plain soft cream background with a large simple rounded rectangle panel in the middle, minimal, empty, no ornaments",
+    "w": 720,
+    "h": 1280,
+    "style": "bg"
+  }
+]

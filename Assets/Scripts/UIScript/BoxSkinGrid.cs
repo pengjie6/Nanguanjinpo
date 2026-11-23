@@ -68,20 +68,20 @@ public class BoxSkinGrid : MonoBehaviour
                     if (currentBoxSkin == itemConfig[i].ID)
                     {
                         Debug.Log("CURRENT BOX SKIN TRUEE" + currentBoxSkin);
-                        skin.GetComponent<BoxItem>().InitSkin(itemConfig[i].ID, true, false);
+                        skin.GetComponent<BoxItem>().InitSkin(itemConfig[i].ID, true, false, itemConfig[i].SkinType);
                         crBoxItem = skin.GetComponent<BoxItem>();
                     }
                     else if (playerData.Contains(itemConfig[i].ID))
                     {
                         Debug.Log(" CONTAIN BOX SKIN " + itemConfig[i].ID);
-                        skin.GetComponent<BoxItem>().InitSkin(itemConfig[i].ID, true, true);
+                        skin.GetComponent<BoxItem>().InitSkin(itemConfig[i].ID, true, true, itemConfig[i].SkinType);
                     }
                     else
                     {
                         int idSkinInShop = shopConfig.IdPrice.Find(idprice => idprice == itemConfig[i].ID);
                         int price = priceConfig.Find(x => x.IdItem == idSkinInShop).Price;
                         skin.GetComponent<BoxItem>().Price = price;
-                        skin.GetComponent<BoxItem>().InitSkin(itemConfig[i].ID, false, false);
+                        skin.GetComponent<BoxItem>().InitSkin(itemConfig[i].ID, false, false, itemConfig[i].SkinType);
                     }
                 }
             }

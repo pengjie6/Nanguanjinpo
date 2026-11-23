@@ -50,11 +50,13 @@ public class SpriteLibControl : MonoBehaviour
         int idType =  type -3;
         switch (idType)
         {
-            case 1: //SLICE SPRITE
-                 name = GetSliceSprite(id);
+            case 1: //紫水晶（ItemConfig 里 id=4 spriteName=Default）
+                // 原来这里取的是 Slice（红宝石）的图，和「紫水晶」的名字/商店预览图对不上，
+                // 表现为「紫水晶点进去变成红宝石」。此处与 case 2 对调修正。
+                name = GetFruitSprite(id);
                 return name;
-            case 2: //FRUIT SPRITE
-                 name = GetFruitSprite(id);
+            case 2: //红宝石（ItemConfig 里 id=5 spriteName=Slice）
+                name = GetSliceSprite(id);
                 return name;
             case 3: //DONUTS
                 name = GetDonutSprite(id);

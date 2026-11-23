@@ -1,0 +1,60 @@
+[
+  {
+    "name": "1_Fruit",
+    "prompt": "exactly one single strawberry only, one object, centered, filling most of the frame, chubby and cute, tiny green leaf",
+    "w": 222,
+    "h": 222,
+    "negative": "multiple, duplicate, many, grid, collage, repetition, set, collection, pattern"
+  },
+  {
+    "name": "11_Fruit",
+    "prompt": "exactly one single whole watermelon only, one object, centered, filling most of the frame, round, light green rind with darker stripes",
+    "w": 222,
+    "h": 222,
+    "negative": "multiple, duplicate, many, grid, collage, repetition, set, collection, pattern"
+  },
+  {
+    "name": "1_Fastfood",
+    "prompt": "exactly one single hamburger only, one object, centered, filling most of the frame, bun with sesame seeds, lettuce and cheese",
+    "w": 222,
+    "h": 222,
+    "negative": "multiple, duplicate, many, grid, collage, repetition, set, collection, pattern"
+  },
+  {
+    "name": "coin",
+    "prompt": "exactly one single golden coin only, one object, centered, round, small star embossed in the middle",
+    "w": 96,
+    "h": 95,
+    "negative": "multiple, duplicate, many, stack, pile, grid"
+  },
+  {
+    "name": "icon_dailygift",
+    "prompt": "exactly one single square gift box only, one object, centered, coral ribbon and bow on top",
+    "w": 160,
+    "h": 138,
+    "negative": "multiple, duplicate, many, grid, collage"
+  },
+  {
+    "name": "icon_trophy",
+    "prompt": "exactly one single golden trophy cup only, one object, centered, two small handles",
+    "w": 108,
+    "h": 102,
+    "negative": "multiple, duplicate, many, grid, collage"
+  },
+  {
+    "name": "BG_default",
+    "prompt": "portrait game background: plain soft mint green wall in the upper two thirds, plain pale cream floor in the lower third, one simple horizontal dividing line, completely empty, minimal, no tiles, no wood planks, no objects",
+    "w": 720,
+    "h": 1280,
+    "style": "bg",
+    "transparent": false
+  },
+  {
+    "name": "BG_skin",
+    "prompt": "portrait game background: plain soft cream color, one large simple rounded rectangle panel of pure white in the middle, completely empty, minimal, no ornaments",
+    "w": 720,
+    "h": 1280,
+    "style": "bg",
+    "transparent": false
+  }
+]

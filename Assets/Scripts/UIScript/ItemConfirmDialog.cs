@@ -104,13 +104,13 @@ public class ItemConfirmDialog : BaseDialog
         switch (type)
         {
             case ItemType.CHANGE:
-                tutorial_lb.text = "销毁钩子上的水果";
+                tutorial_lb.text = "销毁钩子上的宝石";
                 break;
             case ItemType.HAMMER:
-                tutorial_lb.text = "选择一个水果销毁!!";
+                tutorial_lb.text = "选择一颗宝石销毁!!";
                 break;
             case ItemType.ROTATE:
-                tutorial_lb.text = "摇一摇盒子让水果动起来";
+                tutorial_lb.text = "摇一摇盒子让宝石动起来";
                 break;
         }
     }
